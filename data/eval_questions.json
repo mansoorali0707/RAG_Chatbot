@@ -1,0 +1,8 @@
+[
+  {"question": "How long does the battery last?", "source": "sample_manual.pdf", "page": 1, "keyword": "12 hours"},
+  {"question": "How much does the Widget weigh?", "source": "sample_manual.pdf", "page": 1, "keyword": "450 grams"},
+  {"question": "What cable is used for charging?", "source": "sample_manual.pdf", "page": 2, "keyword": "USB-C"},
+  {"question": "How do I start the pump?", "source": "sample_manual.pdf", "page": 2, "keyword": "green button"},
+  {"question": "What does a blinking red light mean?", "source": "sample_manual.pdf", "page": 3, "keyword": "replaced"},
+  {"question": "How long is the warranty?", "source": "sample_manual.pdf", "page": 3, "keyword": "24 months"}
+]

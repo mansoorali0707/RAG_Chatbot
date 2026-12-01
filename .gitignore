@@ -1,0 +1,20 @@
+# Environment and secrets
+.env
+.venv/
+venv/
+
+# Generated data (rebuild with the commands in the README)
+chroma_db/
+__pycache__/
+*.pyc
+*.log
+
+# User documents. Never commit PDFs: they may be copyrighted or private.
+data/pdfs/*
+!data/pdfs/.gitkeep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
